@@ -1,0 +1,394 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.7;
+}
+
+
+header {
+    background: linear-gradient(135deg, #0d47a1, #1976d2);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 18px;
+    color: #e3f2fd;
+}
+
+nav {
+    background-color: #ffffff;
+    padding: 15px 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 35px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #0d47a1;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #2196f3;
+    border-bottom: 2px solid #2196f3;
+    padding-bottom: 5px;
+}
+
+/* MAIN CONTENT*/
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+    color: #0d47a1;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+section h3 {
+    color: #1565c0;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+section p {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+
+#home {
+    text-align: center;
+    padding: 60px 35px;
+    background: linear-gradient(135deg, #e3f2fd, #ffffff);
+    border-left: 5px solid #1976d2;
+}
+
+#home h2 {
+    font-size: 34px;
+}
+
+
+#courses article {
+    display: inline-block;
+    vertical-align: top;
+    width: 31.5%;
+    min-height: 160px;
+    margin: 10px 0.5%;
+    padding: 25px;
+    background-color: #f1f7ff;
+    border-radius: 10px;
+    border: 1px solid #d7e8fa;
+    transition: 0.3s;
+}
+
+#courses article:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(13, 71, 161, 0.15);
+    border-color: #1976d2;
+}
+
+#courses article h3 {
+    color: #0d47a1;
+}
+
+
+#resources figure {
+    display: inline-block;
+    vertical-align: top;
+    width: 31%;
+    margin: 10px 1%;
+    background-color: #f5f9ff;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+#resources figure img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+#resources figure img:hover {
+    transform: scale(1.05);
+}
+
+#resources figcaption {
+    padding: 12px;
+    font-size: 14px;
+    color: #555;
+}
+
+
+#resources article {
+    display: inline-block;
+    vertical-align: top;
+    width: 31%;
+    min-height: 190px;
+    margin: 10px 0.5%;
+    padding: 22px;
+    background-color: #f1f7ff;
+    border-radius: 10px;
+    border: 1px solid #d7e8fa;
+    transition: 0.3s;
+}
+
+#resources article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.1);
+}
+
+#resources article a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 9px 18px;
+    background-color: #1565c0;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#resources article a:hover {
+    background-color: #0d47a1;
+}
+
+
+#about {
+    background-color: #eaf4ff;
+    border-left: 5px solid #1976d2;
+}
+
+#about p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+
+main > p {
+    margin: 15px 0;
+}
+
+main > p a {
+    display: inline-block;
+    padding: 12px 22px;
+    background-color: #1976d2;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+main > p a:hover {
+    background-color: #0d47a1;
+    transform: translateY(-3px);
+}
+
+
+aside {
+    background-color: #ffffff;
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 12px;
+    border-left: 5px solid #1976d2;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+aside h2,
+aside h3 {
+    color: #0d47a1;
+    margin-bottom: 15px;
+}
+
+aside ul {
+    padding-left: 25px;
+    margin-bottom: 25px;
+}
+
+aside ul li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+
+footer {
+    background-color: #0d2d50;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 40px;
+}
+
+footer h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #d6e4f0;
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    #courses article,
+    #resources article {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    #resources figure {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    #resources figure img {
+        height: 230px;
+    }
+
+    #home h2 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    nav ul {
+        gap: 10px 18px;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+
+    section h3 {
+        font-size: 19px;
+    }
+
+    footer h2 {
+        font-size: 24px;
+    }
+}
+
+#media {
+    text-align: center;
+    background-color: #eaf4ff;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+#media h2 {
+    color: #0d47a1;
+    margin-bottom: 20px;
+}
+
+.media-box {
+    margin: 25px auto;
+}
+
+.media-box h3 {
+    color: #1565c0;
+    margin-bottom: 15px;
+}
+
+#media video {
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    border-radius: 10px;
+}
+
+#media audio {
+    width: 100%;
+    max-width: 500px;
+    margin: 10px auto;
+}
